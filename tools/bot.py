@@ -31,7 +31,7 @@ def icon(im):
     c=k.cumsum(0).cumsum(1); c=np.pad(c,((1,0),(1,0))); n=15; w=c[n:,n:]-c[:-n,n:]-c[n:,:-n]+c[:-n,:-n]
     if w.max()<55: return None
     y,x=np.unravel_index(w.argmax(),w.shape); return ((x+7-92)/1.45,(y+7-92)/1.45)
-_HT=np.asarray(Image.open('t/hang.png').convert('L')).astype(float).ravel()
+_HT=np.asarray(Image.open('tools/hang.png').convert('L')).astype(float).ravel()
 def hang(im):
     '''행거 화면인가'''
     if not im: return False

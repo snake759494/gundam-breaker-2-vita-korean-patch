@@ -3,14 +3,14 @@ chcp 65001 >nul
 setlocal EnableDelayedExpansion
 cd /d "%~dp0"
 echo ==============================================================
-echo  건담 브레이커 2 PS Vita 한글패치 @VER@
+echo  건담 브레이커 2 PS Vita 한글패치 @VER@ [@ED@]
 echo ==============================================================
 echo.
 echo  이 폴더에 다음을 함께 두세요.
 echo   - xdelta3.exe (또는 xdelta.exe)
 echo   - app\PCSG00412      복호화된 게임 폴더
 echo   - patch\PCSG00412    복호화된 업데이트 폴더 (app에 이미 합쳤다면 없어도 됩니다)
-echo  결과는 rePatch, 선택_sce_sys 폴더에 만들어집니다.
+echo  결과는 @OUT@, 선택_sce_sys 폴더에 만들어집니다.
 echo.
 set "XD="
 for %%X in (xdelta3.exe xdelta.exe) do if not defined XD if exist "%%X" set "XD=%CD%\%%X"
@@ -23,8 +23,8 @@ for /f "usebackq tokens=1-4 delims=|" %%A in ("list.txt") do call :one "%%A" "%%
 echo.
 echo 완료 !DONE!개, 건너뜀 !SKIP!개, 실패 !FAIL!개
 if "!FAIL!"=="0" (
-  echo   - 실기: rePatch 폴더를 ux0: 에 복사 ^(rePatch reDux0 플러그인 필요^)
-  echo   - Vita3K: rePatch\PCSG00412 은 ux0\app\PCSG00412 에 덮어쓰기
+@PSVita@  echo   - rePatch 폴더를 실기의 ux0: 에 복사하세요. ^(rePatch reDux0 플러그인 필요^)
+@Vita3K@  echo   - Vita3K_app\PCSG00412 안의 내용을 Vita3K의 ux0\app\PCSG00412 에 덮어쓰세요.
 ) else (
   echo [실패] 위 오류를 확인하세요. 원본은 바뀌지 않았습니다.
 )
@@ -37,7 +37,7 @@ exit /b
 set "S="
 set "S=app\PCSG00412\%~4"
 if exist "patch\PCSG00412\%~4" set "S=patch\PCSG00412\%~4"
-set "O=rePatch\PCSG00412\%~2"
+set "O=@OUT@\PCSG00412\%~2"
 if "%~1"=="sys" set "O=선택_sce_sys\PCSG00412\%~2"
 if not exist "!S!" (
   if "%~1"=="app" (echo [오류] !S! 가 없습니다. & set /a FAIL+=1) else (set /a SKIP+=1)

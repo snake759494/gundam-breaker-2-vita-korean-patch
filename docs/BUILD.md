@@ -18,4 +18,22 @@
 | `tools/usm.py`, `tools/mvsub.py` | USM 동영상의 자막(@SBT)을 바꿈 |
 | `tools/m1v.py`, `tools/mvplate.py` | 영상에 박힌 이름표를 바꿈. 영상을 다시 압축하지 않고 MPEG-1 조각에서 이름표가 있는 칸만 갈아 끼움 |
 | `tools/man.py` | 전자 설명서 그림 |
-| `tools/pack.py` | 배포 꾸러미를 만들고 xdelta를 되돌려 맞춰 봄 |
+| `tools/mkv3k.py` | 실기용 006 묶음에 고친 셰이더 2개를 더해 Vita3K용 006 묶음을 만듦 |
+| `tools/gxpfix.py`, `tools/dxtfix.py`, `tools/usse.py`, `tools/gxpscan.py` | Vita3K용 셰이더 고치기와 셰이더 읽기 |
+| `tools/pack.py` | 실기용과 Vita3K용 꾸러미를 함께 만들고 xdelta를 되돌려 맞춰 봄 |
+
+## 두 가지 버전
+
+배포판은 언제나 실기용(PSVita)과 Vita3K용 두 벌입니다. 만드는 순서는 `build.py` → `mkv3k.py` → `pack.py`이고, `pack.py` 한 번에 두 벌이 나옵니다. 둘의 차이는 `masterPSP2/GxArchivedFile006.dat` 하나이며, Vita3K용에는 아래 셰이더 2개가 더 들어 있습니다.
+
+### 1. 행거의 어두운 회갈색
+- 셰이더: `texCombineColor` (묶음 키 `a0b392df_cd5c6610`)
+- 도색용 그림 16장을 texture buffer로 넘기는데, Vita3K는 셰이더의 대응표(`texture_buffer_dependent_sampler`)를 보지 않고 버퍼 자리 번호를 그대로 텍스처 번호로 씁니다. 자리와 번호가 다른 14장이 뒤바뀌어, 색 대신 녹·때 그림이 곱해집니다.
+- 텍스처 번호를 자리 순서와 같게 다시 매기고 대응표도 함께 고쳤습니다.
+
+### 2. 전투의 청록 얼룩
+- 셰이더: 도색 결과를 DXT로 압축하는 단계 (묶음 키 `a0b392df_664f95b0`)
+- Vita3K는 임시 레지스터를 r0~r79의 80개만 만듭니다(`REG_TEMP_COUNT`). 이 셰이더는 r80~r82에 블록의 최소 색을 두므로 최소 빨강이 0이 되고, 압축된 색에서 빨강이 빠집니다.
+- 레지스터 번호만 80개 안쪽의 빈자리로 옮겼습니다. 명령의 수와 순서는 같습니다. 무작위 블록 797개로 원래 셰이더와 같은 결과가 나오는 것을 확인했습니다.
+
+두 문제 모두 Vita3K 4773판과 4790판에서 확인했습니다. 고친 셰이더는 실기에서 시험하지 않았으므로 실기용에는 넣지 않습니다.

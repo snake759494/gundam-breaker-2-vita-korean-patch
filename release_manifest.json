@@ -1,9 +1,13 @@
 {
- "version": "v1.0",
+ "version": "v1.1",
  "game": "ガンダムブレイカー2 / PCSG00412 / PS Vita",
  "xdelta_options": "-e -0 -S none -A",
  "files": [
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "eboot.bin",
    "source": "eboot.bin",
@@ -12,9 +16,14 @@
    "xdelta_size": 5231076,
    "xdelta_sha256": "8a87f24991a443676a06da960dcd7fc7527abce1b1c422dc5058213663e9cf24",
    "output_size": 5234973,
+   "output_md5": "d0e118e5bc8ad6689d210055bd941499",
    "output_sha256": "508913da619f88acbd48d450b2bce5e0f687f0e5825369c37756c792f6f26eb8"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/advertise.usm",
    "source": "finalizedPSP2/GP/movie/advertise.usm",
@@ -23,9 +32,14 @@
    "xdelta_size": 565,
    "xdelta_sha256": "8460c583ee0801c77753f726e0a9263a2d61a20f5fd9db4d49a7660d1665994e",
    "output_size": 62479168,
+   "output_md5": "04dafd3e966d11018ba944d122ecd2f6",
    "output_sha256": "b67b4b7e8e26bbff3f9c6bcbc5c4a541487fc5cd68d8dce0090ac9a8f204c0a9"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov101090.usm",
    "source": "finalizedPSP2/GP/movie/mov101090.usm",
@@ -34,9 +48,14 @@
    "xdelta_size": 1467,
    "xdelta_sha256": "069c374d647a5f3f36aee637c8685715ac2e8e3367989b7728c09292dccfb6d0",
    "output_size": 56599520,
+   "output_md5": "ce14bc1c05201f70c319c1fa15a2d434",
    "output_sha256": "ac0a8c2c5f20f7c2c729e9265075bb10db021f004a8585353509e37cca94fd30"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov108020.usm",
    "source": "finalizedPSP2/GP/movie/mov108020.usm",
@@ -45,9 +64,14 @@
    "xdelta_size": 1972699,
    "xdelta_sha256": "62e9e3533779fb95ba2b123a8c5004538d014f0fd426008d4bc2b278c74e70a0",
    "output_size": 10566048,
+   "output_md5": "160516c378b32dcd62376eea519e968d",
    "output_sha256": "b94ff89d375f853c517ef1935c1f8d6fabf325012f8571aca8de3d85cfb3d92d"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov108020_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov108020_asia.usm",
@@ -56,9 +80,14 @@
    "xdelta_size": 631,
    "xdelta_sha256": "94bf6cfec0b04fa06275a63e203c06c531b5119a177bf06b177c1aa4cbdfb96a",
    "output_size": 9432960,
+   "output_md5": "b4fad483207a7c45c14793e2ae7153d7",
    "output_sha256": "a66373a6792fcaf23627520efd36c3544a991e5139e050ee48c7c3a49277f16d"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov120020.usm",
    "source": "finalizedPSP2/GP/movie/mov120020.usm",
@@ -67,9 +96,14 @@
    "xdelta_size": 1468007,
    "xdelta_sha256": "40e572ed4066e109fcb005b1d8a7880645791815d40ff4c94ae2ab745ef5cb5d",
    "output_size": 62618464,
+   "output_md5": "9d443e0b4dadafea9efbacffec100cf8",
    "output_sha256": "126741c30b9cd3cebc19352065297aa531e8d803c1da4e4e049d2d699990f326"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov120020_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov120020_asia.usm",
@@ -78,9 +112,14 @@
    "xdelta_size": 783,
    "xdelta_sha256": "ceecd97c742db63c450af29f5a44efb1ad6e40b4afcdb4141dd8187e6badb430",
    "output_size": 61785920,
+   "output_md5": "8557b10f50d719319910df5e91d3013c",
    "output_sha256": "50f58bf1c4b96fbbe2583806976bd9bcb84cbe2d498626132529e9ba52835091"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov127020.usm",
    "source": "finalizedPSP2/GP/movie/mov127020.usm",
@@ -89,9 +128,14 @@
    "xdelta_size": 951870,
    "xdelta_sha256": "e3fb8b987d39c12c990e422b94c3181dc106b5db52c4217f2eaeb60366ed274b",
    "output_size": 6358240,
+   "output_md5": "0bbb35cb92b56cf8887d31bf2dced331",
    "output_sha256": "61711b4c2469cf95881abd62b7f0b9632cb876c4dc778beb78897714d2b903c5"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov127020_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov127020_asia.usm",
@@ -100,9 +144,14 @@
    "xdelta_size": 463,
    "xdelta_sha256": "5d7467096713fcfa067725a88db8f1bb6700307101c6a574177865256ee85fa7",
    "output_size": 5867584,
+   "output_md5": "fbaec5ae8957d0a22fff8ee236790a77",
    "output_sha256": "8863afcdf07724777356fdc084ff2ef8794256cdfe62af07d012837da1e91d18"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov144050.usm",
    "source": "finalizedPSP2/GP/movie/mov144050.usm",
@@ -111,9 +160,14 @@
    "xdelta_size": 709262,
    "xdelta_sha256": "fcb2d4dc2f369eeb2a61475321662f08d4a044a05645315154c370348cfe6bc2",
    "output_size": 30200800,
+   "output_md5": "f9d963750112eace54e92122e23a7f08",
    "output_sha256": "d2c75ffa7caa2873af4171722342b0628caf0ed52f480480f3d0b1f2e00cb425"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov144050_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov144050_asia.usm",
@@ -122,9 +176,14 @@
    "xdelta_size": 241,
    "xdelta_sha256": "bb805d0533c072eee21973d07c382761732ea3239213b107876f326f88a49aa3",
    "output_size": 29843392,
+   "output_md5": "1d2570ff435a2dc2037b4f2474b67106",
    "output_sha256": "1f22c3796d78598b67877e3b88486c74f5bc39c92c581d04f365cfb548841ef9"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145000.usm",
    "source": "finalizedPSP2/GP/movie/mov145000.usm",
@@ -133,9 +192,14 @@
    "xdelta_size": 2446973,
    "xdelta_sha256": "245f11b79f24f1ebdd4a85e779436ef5b4aff847a7db0faac02814f7fd99b544",
    "output_size": 32835168,
+   "output_md5": "afd0ddff56b6511e7b7fc04c0cff32d9",
    "output_sha256": "d4f92e6708838aba95cf7dd242b6850ad710b56f2069ee191a8c338ef4893407"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145000_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov145000_asia.usm",
@@ -144,9 +208,14 @@
    "xdelta_size": 931,
    "xdelta_sha256": "7cf4563ff5f3d646841588063b38c483d158418e628287ec4b044ddd2a69444d",
    "output_size": 31341344,
+   "output_md5": "8ebf564719c5f61c506d36e724a54a48",
    "output_sha256": "a53470f730351f388abfc1022b25a8fdfd8dea7a993d8e9df09e30f1e899b9ac"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145010.usm",
    "source": "finalizedPSP2/GP/movie/mov145010.usm",
@@ -155,9 +224,14 @@
    "xdelta_size": 346,
    "xdelta_sha256": "e6fa17ed439478baacfa59df6fda8785909e8e293dce699a470333663047b91f",
    "output_size": 18017504,
+   "output_md5": "5d3a2259737c7519fe759a6d5ffbfbda",
    "output_sha256": "cf02818ba94b0a9634e3c246776bd39eecd6055b6d6080065bb84b32a839dd7a"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145070.usm",
    "source": "finalizedPSP2/GP/movie/mov145070.usm",
@@ -166,9 +240,14 @@
    "xdelta_size": 189,
    "xdelta_sha256": "e04860189909d86639d02939941babff8668e86f60d81f3d32cfb69ac00adf9b",
    "output_size": 16576544,
+   "output_md5": "ea3372117491c29563b951ff5a443f80",
    "output_sha256": "6d93b425592950c6a8a252fae6a866d0031d2000ee5e7c9ae450020a883c84be"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145120.usm",
    "source": "finalizedPSP2/GP/movie/mov145120.usm",
@@ -177,9 +256,14 @@
    "xdelta_size": 1756400,
    "xdelta_sha256": "fce078ce7cf713d1c6f9c2f9757140f52a09832689936fa65c94ddff7ad940e0",
    "output_size": 228347040,
+   "output_md5": "ba12aaa83aa3db6277862cfecbdb75e1",
    "output_sha256": "097494ac1eea98f4c760d88a53868e26021e98db1be4a0f564940a953a0a2e8e"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "app",
    "path": "finalizedPSP2/GP/movie/mov145120_asia.usm",
    "source": "finalizedPSP2/GP/movie/mov145120_asia.usm",
@@ -188,9 +272,13 @@
    "xdelta_size": 2095,
    "xdelta_sha256": "ce3277b550a83027b7607faf1ca23c62e4fa1e48c042da6abe0f0cade49be0eb",
    "output_size": 227246464,
+   "output_md5": "acf4180c1198da7d3655b89204ddbe72",
    "output_sha256": "cbb2ff09fbf0c2b9bbfa531578e8bbb653d1384345a3e653f8d245757df1ea9a"
   },
   {
+   "editions": [
+    "PSVita"
+   ],
    "kind": "app",
    "path": "masterPSP2/GxArchivedFile006.dat",
    "source": "eboot.bin",
@@ -199,9 +287,29 @@
    "xdelta_size": 9822622,
    "xdelta_sha256": "3c29b83c16ec4c8e36baa3d80c52f497838b84d2d920fa99379b62a818fca9be",
    "output_size": 9861815,
+   "output_md5": "952e3cb0397b03dfdd9f79f7c115143c",
    "output_sha256": "db20aa595b3fb2fac7653ff1ecebf4a91f2e3766a508ebfb8e34e3ab1d4012a4"
   },
   {
+   "editions": [
+    "Vita3K"
+   ],
+   "kind": "app",
+   "path": "masterPSP2/GxArchivedFile006.dat",
+   "source": "eboot.bin",
+   "source_size": 5242432,
+   "source_md5": "e2397fb1576c884dcf1e573e394dcce6",
+   "xdelta_size": 9826318,
+   "xdelta_sha256": "b5f77cd44760c8e4a87fe04de5d68805dfd21f5683df33249c05f1d4948cb706",
+   "output_size": 9865710,
+   "output_md5": "477761c0c3ec68c0a6227f70a8f7ee0b",
+   "output_sha256": "c32042d55f457f0ea64f5f73bc32327e3aa2989774ea2c0c1181857e8150c491"
+  },
+  {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/livearea/contents/frame5.png",
    "source": "sce_sys/livearea/contents/frame5.png",
@@ -210,9 +318,14 @@
    "xdelta_size": 20676,
    "xdelta_sha256": "485013605fcba3b8990de143a143f7a0bf9d7fefceab9a1d97abdfdba192eac7",
    "output_size": 20686,
+   "output_md5": "489820b1d73a0f633fa540ed88d62dbc",
    "output_sha256": "e330fd551bab2092deb00bfa3c25c9739f88821b96dc5346f4276698eb4d1852"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/livearea/contents/frame7.png",
    "source": "sce_sys/livearea/contents/frame7.png",
@@ -221,9 +334,14 @@
    "xdelta_size": 40964,
    "xdelta_sha256": "2939a51037176c43192c1143573ddaf1f52af30a3a606a7db315fe30259fc856",
    "output_size": 40974,
+   "output_md5": "a3cbf56f93d8830f2a5a079483f431af",
    "output_sha256": "568d3a277ea0a4dd3fc370b883f41fb4254cc9a2b2df8e8272a3f46ae8255ad3"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/livearea/contents/gate.png",
    "source": "sce_sys/livearea/contents/gate.png",
@@ -232,9 +350,14 @@
    "xdelta_size": 16462,
    "xdelta_sha256": "cff9625e89b43a6f7e58c08ebde9810d53fb718f838edca4809c2e1b39db26dd",
    "output_size": 16477,
+   "output_md5": "d4261dce6f243d649d0db06afe012514",
    "output_sha256": "93cf9d2a695cc74506340a9f4679fbe08c22870d4c77097452b6e6c77a21a31d"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/livearea/contents/template.xml",
    "source": "sce_sys/livearea/contents/template.xml",
@@ -243,9 +366,14 @@
    "xdelta_size": 139,
    "xdelta_sha256": "7912fcf8de6a30402a955569dcaf33f9481ec8a04ac7a7f37d596d9427e30df7",
    "output_size": 1575,
+   "output_md5": "cd051dc44bfd3745e3ed9c380196db45",
    "output_sha256": "e90e5e3d4c35e7791b80867a5bfa89fce782dd8e7cc91c6a1957f21bcd803e3e"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/001.png",
    "source": "sce_sys/manual/001.png",
@@ -254,9 +382,14 @@
    "xdelta_size": 84425,
    "xdelta_sha256": "db2d7d6137014a0317a707249ef8e5a43224f73625aa7349f100f72741de9992",
    "output_size": 84441,
+   "output_md5": "b2b901818597f91ede3d9b5d9bbd6fe8",
    "output_sha256": "4704de1f02d31278ccfc264ee46e93960d9c829a25d7985696945612cdbd73c1"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/002.png",
    "source": "sce_sys/manual/002.png",
@@ -265,9 +398,14 @@
    "xdelta_size": 151052,
    "xdelta_sha256": "9c174df2ee4bfc4ff80e605bb63537568829763a48bb793ba96daf7e494035cf",
    "output_size": 151083,
+   "output_md5": "d2c4b7068654e83ba734393a6a764771",
    "output_sha256": "74fce8958d24b2035a12757954a75fdd3b5e95b42390f6f12bdfc467e1331eb5"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/003.png",
    "source": "sce_sys/manual/003.png",
@@ -276,9 +414,14 @@
    "xdelta_size": 175222,
    "xdelta_sha256": "f12202dfbbd684b327a0829c515e2486790ebf378c54726daa2829172c4d8c76",
    "output_size": 175231,
+   "output_md5": "b471687bfac0466cea0fd36977271323",
    "output_sha256": "43108e2eb91e2b69800b3a29f1aac9e15d1bd2f8758f6bc67a5dae126c9a27de"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/004.png",
    "source": "sce_sys/manual/004.png",
@@ -287,9 +430,14 @@
    "xdelta_size": 211930,
    "xdelta_sha256": "d29185e0d6665617452dbae346557b8b172f0e0a1a924e5ae471c464184c0cb3",
    "output_size": 212001,
+   "output_md5": "ed7f15b7c2ce3dcbe12a5fece7375552",
    "output_sha256": "0b68776075823f91012f3f82e83ed7d33498dbbbf16ad58f34760a6d9d23ffea"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/005.png",
    "source": "sce_sys/manual/005.png",
@@ -298,9 +446,14 @@
    "xdelta_size": 196605,
    "xdelta_sha256": "977bdab122cb2a087ef8d27cd56cb951e755e44bd9d842a20d470ea8c5230f5a",
    "output_size": 196704,
+   "output_md5": "2e95db1a4470f5d68bb3732ebefba0ad",
    "output_sha256": "e285734e953e354b854065ed1adfe3beec5885b6a0d1c01852b86dc76a619866"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/006.png",
    "source": "sce_sys/manual/006.png",
@@ -309,9 +462,14 @@
    "xdelta_size": 188321,
    "xdelta_sha256": "4f0511e74f47061ac2bcd3184a1e1c81d294662c9b6a83a5af7307e764306e3c",
    "output_size": 188330,
+   "output_md5": "54c1199c02401c84c79629a6031efda2",
    "output_sha256": "3c13983d27dc038ad785edff18179a637b1b9d986ff2ce496fd8b635a07d80d7"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/007.png",
    "source": "sce_sys/manual/007.png",
@@ -320,9 +478,14 @@
    "xdelta_size": 220467,
    "xdelta_sha256": "92693bdee7268cf29eba4aada3078380c9e4784793e13fd5514f2229ad1fb8f1",
    "output_size": 220546,
+   "output_md5": "1e86de6debe0bdec1cc7b65b0e34cd43",
    "output_sha256": "1eeef3a1e54714e39218bc1bd66b3bfb003c38e1f28cf8a97d76aef2a0993024"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/008.png",
    "source": "sce_sys/manual/008.png",
@@ -331,9 +494,14 @@
    "xdelta_size": 266903,
    "xdelta_sha256": "cbf746df8ba3c6e19920a8b66fa8b281054b8d35951cd3bee7bbf7203c2b69b1",
    "output_size": 267021,
+   "output_md5": "3d2419e94578dd8d4f9d426840a4335d",
    "output_sha256": "7f304f79b0a5e2be0f357a451feee8316e0f69770b181a0ef7f327a3271aed36"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/009.png",
    "source": "sce_sys/manual/009.png",
@@ -342,9 +510,14 @@
    "xdelta_size": 267829,
    "xdelta_sha256": "68b7fac966707307c53781c9cafe5d542f064293137fa20dce338be98c8db1c7",
    "output_size": 267967,
+   "output_md5": "dd82210d2f7575e1d32cfe1cf71baebc",
    "output_sha256": "2f346d4244ea43d215f90b52390e81b4d4cbf0d70eb3e28dad832bf430d5e6cd"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/010.png",
    "source": "sce_sys/manual/010.png",
@@ -353,9 +526,14 @@
    "xdelta_size": 260291,
    "xdelta_sha256": "e13da383931aa5b7db917deeddb65c876cdb38b5b80616a0e1d302e966f41b58",
    "output_size": 260465,
+   "output_md5": "b3b6d5fdd28c2396a157d905d9deb50c",
    "output_sha256": "897325b07a0870d790292ba255142bc5def02b24f53f3b262ba1ff02789ce7de"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/011.png",
    "source": "sce_sys/manual/011.png",
@@ -364,9 +542,14 @@
    "xdelta_size": 214298,
    "xdelta_sha256": "e713f46404bf5c878859dcc4525ab449c53e0352a91eaab96c4e219a4405bf1e",
    "output_size": 214344,
+   "output_md5": "4afa80b81f96e129c099cec95eb44d23",
    "output_sha256": "2b583e4b781eca00f00e4441248225e1defdc70045f6e4162ca812e866c5f872"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/012.png",
    "source": "sce_sys/manual/012.png",
@@ -375,9 +558,14 @@
    "xdelta_size": 361760,
    "xdelta_sha256": "8fad82abed34c9a246fd42aad93c98180f1990f78cefde0a640808b110d72957",
    "output_size": 361985,
+   "output_md5": "037d2482b4682b6cc895db09b95a471a",
    "output_sha256": "d0bdab61c437bd25aaf853ed20d084272d6889f50184b00118d7f8327fb2c8fa"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/013.png",
    "source": "sce_sys/manual/013.png",
@@ -386,9 +574,14 @@
    "xdelta_size": 353903,
    "xdelta_sha256": "18cb34378190c8b7b85514e67c9e0d06530c3a5c897b6f1ec3ca18817de2242b",
    "output_size": 353912,
+   "output_md5": "6ca551290cee47c2c02d154508d8a181",
    "output_sha256": "3213d18cddebccfe0e7983ef374c948bd5486034c735f8bcab57e5af058740a4"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/014.png",
    "source": "sce_sys/manual/014.png",
@@ -397,9 +590,14 @@
    "xdelta_size": 432060,
    "xdelta_sha256": "c8a6a2896200d0c39c580b76ec322876869e11f5bae348a4773168fbd5fb0b45",
    "output_size": 432132,
+   "output_md5": "402909fd51143d5e0f0e0414f47e5d9e",
    "output_sha256": "c20f5e7bb1d8152c89323f9725adf789dd445e142096da4e2ebe44433aa76ce7"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/015.png",
    "source": "sce_sys/manual/015.png",
@@ -408,9 +606,14 @@
    "xdelta_size": 357214,
    "xdelta_sha256": "68bbeda5ac792af0adf4b78cfdd87584d42f8acad5d9f61aa785f442c8607452",
    "output_size": 357426,
+   "output_md5": "61dd8bd3fcdc84f4b1650e34131d41b7",
    "output_sha256": "8d44e8bd6bbc6343edd2420cf4fa6d93cc99941dfd4303e06bcd0e6aaf3dc06c"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/016.png",
    "source": "sce_sys/manual/016.png",
@@ -419,9 +622,14 @@
    "xdelta_size": 294832,
    "xdelta_sha256": "e09e4a89a63f36b7a4c0883cc7ce8c50a4cb5f73996da6c75ab3d1eee631f292",
    "output_size": 294875,
+   "output_md5": "d505ed12391633dd6057fa6a825d75b5",
    "output_sha256": "dee05aed846b88f2132a9c2096b72eb1379c9ace672f0596100548530d6ff957"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/017.png",
    "source": "sce_sys/manual/017.png",
@@ -430,9 +638,14 @@
    "xdelta_size": 257740,
    "xdelta_sha256": "ba3161902610651023618c3fbf072ef78d65bb2cf2c7091b4d401ae3ae8b788e",
    "output_size": 257919,
+   "output_md5": "8020004864ec11ed4f8e517a52531a2f",
    "output_sha256": "bd861ad51a14b787c04a29c5079ac5ccaa441402eda8720eb58aec3b94621b29"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/018.png",
    "source": "sce_sys/manual/018.png",
@@ -441,9 +654,14 @@
    "xdelta_size": 165558,
    "xdelta_sha256": "27c75953d95b7bece701ec02b43146a0181d62a779f084f0dd940b547b0d211e",
    "output_size": 165567,
+   "output_md5": "f2fc8be1298faaed283c7313348f6ffb",
    "output_sha256": "b78bd504b09accc683d9f43090b020187f836e49e374dfc00d8d1b3baf73c4b3"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/019.png",
    "source": "sce_sys/manual/019.png",
@@ -452,9 +670,14 @@
    "xdelta_size": 266623,
    "xdelta_sha256": "0b736579a2c94a9f8a8b24eb5b0328287efa1f9ae34701723352e41efeab6fc8",
    "output_size": 266694,
+   "output_md5": "17f44b24da6bef89bf9095c3b2175e28",
    "output_sha256": "feaa77c8a9c8fb9fa95f270ab6376069b965d80baaf42112d2fbc823a9a8c9e3"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/020.png",
    "source": "sce_sys/manual/020.png",
@@ -463,9 +686,14 @@
    "xdelta_size": 301448,
    "xdelta_sha256": "357f8c7652d1e866759013b06e3e6b055b36f67607efa369cb82d5d9b4f3f50a",
    "output_size": 301457,
+   "output_md5": "04bb3d826156cf68f3de5696da5de618",
    "output_sha256": "2beca56c49b41b8ff9ca79dbf1c3d46671a3ce273f27b1b57d43fc7eb594adc4"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/021.png",
    "source": "sce_sys/manual/021.png",
@@ -474,9 +702,14 @@
    "xdelta_size": 271227,
    "xdelta_sha256": "2990aa1837e6eb8d2aa78b5699d8ce6e7db0d5b8d4a7bbf5ff94d8df9511b31b",
    "output_size": 271283,
+   "output_md5": "da22913ed9ad45bb7dcba0870f96d8f5",
    "output_sha256": "8a467d7d927e318194b16d90ea5565fa29ff410821357d82559d70a40c563c65"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/022.png",
    "source": "sce_sys/manual/022.png",
@@ -485,9 +718,14 @@
    "xdelta_size": 229409,
    "xdelta_sha256": "acf0eec6c2eee8f2e9013d5e6bd777eafc8500b1f5d6175aab18585d8444f5ae",
    "output_size": 229503,
+   "output_md5": "82f4f6ee612a10361aa5b16f7b4659e0",
    "output_sha256": "b04a190a6e7f359950cc7eaeaa24b5af04df69ef9fbc1e63024ce80f27d19d79"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/023.png",
    "source": "sce_sys/manual/023.png",
@@ -496,9 +734,14 @@
    "xdelta_size": 210005,
    "xdelta_sha256": "15d3d932bd2de0d35d5a958e932acca4c8202fd0cacd25c1b97044d8bcf1d47c",
    "output_size": 210020,
+   "output_md5": "eb48780713beee52ab370efbddf92941",
    "output_sha256": "dc9cdbcc99b52dae6717d6b1b44846be44605ad92ccf30b56b6449b01a64de13"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/024.png",
    "source": "sce_sys/manual/024.png",
@@ -507,9 +750,14 @@
    "xdelta_size": 244785,
    "xdelta_sha256": "c9782400536f9a12556feefc95664e98b1e847a0d246da914a27e4f81d20406b",
    "output_size": 244794,
+   "output_md5": "423a2c6a7ee7288f447ca231d332f733",
    "output_sha256": "94bfbf7e3fa5cc4bd324a89d33814a7a5506ba1106c14ff6f8f65893ae82baaf"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/025.png",
    "source": "sce_sys/manual/025.png",
@@ -518,9 +766,14 @@
    "xdelta_size": 154543,
    "xdelta_sha256": "419fa123bb0a3b67cd3d4e712c976b7918fcd27bbf73fac936b6fa1052b32801",
    "output_size": 154555,
+   "output_md5": "9a3eb266d81d7811238ac0d6f76567cc",
    "output_sha256": "b1e6be124f67923b77564f3459558ce0107eb26953f5ac15aa8be596b649cede"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/026.png",
    "source": "sce_sys/manual/026.png",
@@ -529,9 +782,14 @@
    "xdelta_size": 251150,
    "xdelta_sha256": "63c84665f3d9642ea58c75f4244b1ed08e641bebc1259ade4cc3654e7eaca9d9",
    "output_size": 251159,
+   "output_md5": "d59a517ac9c8a62b476721206a92a871",
    "output_sha256": "77ea74dd58a680d3b9a15fe2a38f72484d621843c65b8927c86e26f7c0b243a5"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/027.png",
    "source": "sce_sys/manual/027.png",
@@ -540,9 +798,14 @@
    "xdelta_size": 221257,
    "xdelta_sha256": "8391949d526b028c8ba044622cdbc9527e5bfd143e8b72901e06f2523cb94bb0",
    "output_size": 221731,
+   "output_md5": "6304cac577584b6267bd47b19841fd49",
    "output_sha256": "0b6caf7982af5e1653cd8286d3cd82251f09c4b85631e29c9390ef3d59b3c274"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/028.png",
    "source": "sce_sys/manual/028.png",
@@ -551,9 +814,14 @@
    "xdelta_size": 239749,
    "xdelta_sha256": "ebf43244535ae6f98f47691eefd10d9e12ce29c671d37dba5992e9acd76716bc",
    "output_size": 239947,
+   "output_md5": "2c1eae46b0f18b9523d65bd57c430ba1",
    "output_sha256": "14b7aba28d4a3e4b95a6246885d3c78650b1e8304e2dd42c73b4f025bbc73f34"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/029.png",
    "source": "sce_sys/manual/029.png",
@@ -562,9 +830,14 @@
    "xdelta_size": 298703,
    "xdelta_sha256": "511480120fb6759bb0af2d7a8eaac7beb2a14525f7ecdec24d0d27fe2a4ace7c",
    "output_size": 298712,
+   "output_md5": "5404639019063621b473439045f509e0",
    "output_sha256": "30ecbea72ad1e839e813084f951e7d7052b9561a984cf5d14cabaa9c13afd081"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/030.png",
    "source": "sce_sys/manual/030.png",
@@ -573,9 +846,14 @@
    "xdelta_size": 174114,
    "xdelta_sha256": "53b11e51020db0a5c95725cf18c1339d8e597f828fd2daa0fc27c849e9ea9355",
    "output_size": 174123,
+   "output_md5": "7d93a4cf8911807a94ab0596f1c6db4c",
    "output_sha256": "9b0fbdfa8a5e49ad3b765216474c97c1c312de0d7de27104446353b3e32c713d"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/031.png",
    "source": "sce_sys/manual/031.png",
@@ -584,9 +862,14 @@
    "xdelta_size": 153946,
    "xdelta_sha256": "61832eb8bb3ad113a27258c76a189f53eddb791b5096559f9b2097c3660bae92",
    "output_size": 153957,
+   "output_md5": "4d8ded99870164335ade087f60e4735f",
    "output_sha256": "fef0dbb1249658c801bb3d581df0e1e8cac58988fa72dbfa3a16094c807752c8"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/032.png",
    "source": "sce_sys/manual/032.png",
@@ -595,9 +878,14 @@
    "xdelta_size": 186448,
    "xdelta_sha256": "ac48c75192cd169907b6ca372a32081892f5dcf0ad3943e78473c29c39b2d966",
    "output_size": 186477,
+   "output_md5": "8080e9cd56d5b9b52b37749cfb28034e",
    "output_sha256": "b3a97edd924d316761afa7a702f40da4b3c344728b1b4d90a77ac9ea42c38f2d"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/033.png",
    "source": "sce_sys/manual/033.png",
@@ -606,9 +894,14 @@
    "xdelta_size": 165208,
    "xdelta_sha256": "a81a665d0d082403e951f7d7dc56332dba0ee80620a0a06189dc7cc34e83c198",
    "output_size": 165395,
+   "output_md5": "b1b997203b83f2c36c65f08dade842f6",
    "output_sha256": "ac2890cf143ccb4aea12af0109589317cf07ad0b5e8274fde50c411abc00a5bf"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/034.png",
    "source": "sce_sys/manual/034.png",
@@ -617,9 +910,14 @@
    "xdelta_size": 270197,
    "xdelta_sha256": "31881ce43df3bbb102d1d7f7483561318570563cf887d0a097362efb78c309e7",
    "output_size": 270355,
+   "output_md5": "b460253af8cff6e1d7b2b39ebf19937b",
    "output_sha256": "6bbfe52c0018c3695cdf8fcf221d0b5ed0c187b4036879156d69ddd8017678f4"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/manual/035.png",
    "source": "sce_sys/manual/035.png",
@@ -628,9 +926,14 @@
    "xdelta_size": 91116,
    "xdelta_sha256": "cf4e62b367ec15299262efdaa702dbeb2981fb4751e7fe69044e06fe2c001f00",
    "output_size": 91131,
+   "output_md5": "9d945a12697b54288836f3bd5c606d2d",
    "output_sha256": "1f80ae85238e72178501c8c797b49f75692ceafb5831fd1cedc39ee5b358770a"
   },
   {
+   "editions": [
+    "PSVita",
+    "Vita3K"
+   ],
    "kind": "sys",
    "path": "sce_sys/param.sfo",
    "source": "sce_sys/param.sfo",
@@ -639,6 +942,7 @@
    "xdelta_size": 113,
    "xdelta_sha256": "05b7a375e10bd870394e61db3c3bbe1292b3c6c9c55b4dd530ab0ff80f87ae32",
    "output_size": 1816,
+   "output_md5": "665e15315e6b74ae64e470b25ea8ec66",
    "output_sha256": "7ff2de688d5534ac0e2a19d2d535af969c885e72840f96e2f23ac1496200a48a"
   }
  ]

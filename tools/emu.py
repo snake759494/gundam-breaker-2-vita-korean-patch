@@ -5,7 +5,7 @@ from PIL import Image
 u32 = ctypes.windll.user32; g32 = ctypes.windll.gdi32
 u32.SetProcessDPIAware()
 HERE = os.path.dirname(os.path.abspath(__file__))
-VD = os.path.join('v3knew', 'app') if os.environ.get('V3KNEW','1')=='1' else 'vita3k'
+VD = {'0': 'vita3k', '1': os.path.join('v3knew', 'app')}.get(os.environ.get('V3KNEW', '1')) or os.path.join(os.environ['V3KNEW'], 'app')
 EXE = os.path.join(HERE, VD, 'Vita3K.exe')
 VK = {'up': 0x26, 'down': 0x28, 'left': 0x25, 'right': 0x27, 'start': 0x0D, 'select': 0xA1,
       'circle': ord('C'), 'cross': ord('X'), 'square': ord('Z'), 'triangle': ord('V'),
